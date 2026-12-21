@@ -29,9 +29,6 @@ Monitor your images, protect your privacy and audit how your pictures are reused
 | 🔐 | **Privacy first** | Encrypted connections and a stated commitment to GDPR compliance |
 | ⚡ | **Fast results** | Searches are advertised to return in just a few seconds |
 
-> [!NOTE]
-> The site states that it searches the **open web only**, excluding social media and video platforms. Uploads are limited to **15 MB per photo** and **5 photos** per search.
-
 ## ⚙️ How it works
 
 <div align="center">
