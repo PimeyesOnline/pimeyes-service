@@ -1,13 +1,14 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Face Search and Reverse Image Search Engine" width="100%">
+<a href="https://pimeyes.online">
+  <img src="assets/banner.png" alt="Face Search and Reverse Image Search Engine" width="100%">
+</a>
 
 <br>
 
 [![Website](https://img.shields.io/badge/WEBSITE-PIMEYES.ONLINE-4F6BFF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=333)](https://pimeyes.online)
 [![Email](https://img.shields.io/badge/EMAIL-SUPPORT@PIMEYES.ONLINE-4F6BFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=333)](mailto:support@pimeyes.online)
-[![Terms](https://img.shields.io/badge/LEGAL-TERMS-4F6BFF?style=for-the-badge&labelColor=333)](https://pimeyes.online/en/terms-of-service)
-[![Privacy](https://img.shields.io/badge/LEGAL-PRIVACY-4F6BFF?style=for-the-badge&labelColor=333)](https://pimeyes.online/en/privacy-policy)
+
 
 ### Find where your face appears online, in seconds.
 
