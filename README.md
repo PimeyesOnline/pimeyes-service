@@ -31,15 +31,7 @@ Monitor your images, protect your privacy and audit how your pictures are reused
 
 ## ⚙️ How it works
 
-<div align="center">
-
-<video src="assets/how-pimeyes%20works.mp4" controls muted loop playsinline width="100%">
-  Your viewer can't play this video. <a href="assets/how-pimeyes%20works.mp4">Watch the demo</a>.
-</video>
-
-<sub>▶️ <a href="assets/how-pimeyes%20works.mp4">Watch the demo video</a></sub>
-
-</div>
+https://github.com/user-attachments/assets/44de452f-4c59-4543-86c5-10171fde5847
 
 | Step | What happens |
 |:-:|---|
