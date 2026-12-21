@@ -31,7 +31,11 @@ Monitor your images, protect your privacy and audit how your pictures are reused
 
 ## ⚙️ How it works
 
-https://github.com/user-attachments/assets/44de452f-4c59-4543-86c5-10171fde5847
+<div align="center">
+
+<video src="https://github.com/user-attachments/assets/44de452f-4c59-4543-86c5-10171fde5847" controls muted loop playsinline width="80%"></video>
+
+</div>
 
 | Step | What happens |
 |:-:|---|
